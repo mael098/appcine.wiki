@@ -2,3 +2,4 @@ BIENVENIDOS A LA WIKI DE GREEN TEA
 
 Esta es una aplicación de cine que está hecha para tener un buen control sobre todo lo relacionado a este
 
+Esta aplicación busca ser lo mas eficiente posible al mismo tiempo siendo amigable con el usuario
